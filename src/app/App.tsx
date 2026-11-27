@@ -905,7 +905,7 @@ function ScreenTentang({ goTo }: { goTo: (s: Screen) => void }) {
           <div style={{ display: "flex", justifyContent: "center" }}>
             <LogoMark size={44} bg={C.dark} />
           </div>
-          <div className="font-[Viga]" style={{ fontSize: 20, fontWeight: 700, color: C.textPri, marginTop: 12, letterSpacing: "0.06em" }}>LEKTUR</div>
+          <div style={{ fontSize: 20, fontWeight: 700, color: C.textPri, marginTop: 12, letterSpacing: "0.06em" }}>LEKTUR</div>
           <div style={{ fontSize: 12, fontWeight: 400, color: C.textSec, lineHeight: 1.6, maxWidth: 260, margin: "6px auto 0" }}>
             Bahan Ajar Digital Membaca Pemahaman Teks Argumentatif Berbasis Strategi Metakognitif PME
           </div>
